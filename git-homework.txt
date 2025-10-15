@@ -1,0 +1,1 @@
+1. The difference between git and github is that git is the local tool used to control version history and branches, while github is the cloud that stores repositories remotely

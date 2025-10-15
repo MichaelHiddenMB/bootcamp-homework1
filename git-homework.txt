@@ -1,1 +1,2 @@
 1. The difference between git and github is that git is the local tool used to control version history and branches, while github is the cloud that stores repositories remotely
+2. Git add <file> stages one specific file, git add . stages everything in the directory, and git add -A stages all files that have been changed.

@@ -1,3 +1,4 @@
 1. The difference between git and github is that git is the local tool used to control version history and branches, while github is the cloud that stores repositories remotely
 2. Git add <file> stages one specific file, git add . stages everything in the directory, and git add -A stages all files that have been changed.
 3. git push uploads all commits on a branch to a given repository on github. Git pull fetches changes from the github repository and applies them to your local system.
+4. Git pull fetches all changes made on the github repository and instantly merges them with your work. Git fetch on the otherhand just fetches the changes without merging them. That allows you to view the differences and changes before deciding if you wanna merge them into your version of the project.
